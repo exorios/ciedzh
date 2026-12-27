@@ -4,7 +4,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-sans);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.55;
 }
 
@@ -21,13 +21,12 @@ a { color: inherit; text-decoration: none; }
 }
 
 .nav-links { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.92rem; }
-
 .wrap { max-width: var(--max-w); margin: 0 auto; padding: 0 1.5rem; }
 
 .hero {
   padding: 5.5rem 0 4rem;
   border-bottom: 1px solid var(--line);
-  position: relative;
+  touch-action: pan-y;
 }
 
 .hero h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); margin: 0 0 0.75rem; letter-spacing: -0.02em; }
@@ -42,14 +41,8 @@ a { color: inherit; text-decoration: none; }
 
 .section { padding: 3.5rem 0; border-bottom: 1px solid var(--line); }
 .eyebrow { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
-
 .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.25rem; }
-
-.card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  padding: 1.15rem;
-}
+.card { background: var(--surface); border: 1px solid var(--line); padding: 1.15rem; }
 
 .chip {
   display: inline-block;

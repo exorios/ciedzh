@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OtherSide — Syed Zulqarnain Haider</title>
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body class="theme-otherside">
+    <header class="nav" id="site-nav"></header>
+    <main class="wrap">
+      <section class="hero">
+        <span class="eyebrow">The OtherSide</span>
+        <h1>Beyond the CV</h1>
+        <p class="subtitle">Personal interests, tastes, and what I'm exploring on my own.</p>
+        <a class="otherside-cue" href="/">← Back to main stream</a>
+      </section>
+      <section class="section">
+        <div class="grid-2" id="otherside-grid"></div>
+      </section>
+    </main>
+    <footer class="footer" id="site-footer"></footer>
+    <script type="module">
+      import { renderNav, renderFooter, renderOtherSide } from "/js/render.js";
+      renderNav(document.getElementById("site-nav"));
+      renderFooter(document.getElementById("site-footer"));
+      renderOtherSide(document.getElementById("otherside-grid"));
+    </script>
+  </body>
+</html>

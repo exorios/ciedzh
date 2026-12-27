@@ -4,11 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>OtherSide — Syed Zulqarnain Haider</title>
+    <link rel="preload" href="/styles/tokens.css" as="style" />
+    <link rel="preload" href="/styles/main.css" as="style" />
     <link rel="stylesheet" href="/styles/tokens.css" />
     <link rel="stylesheet" href="/styles/main.css" />
   </head>
   <body class="theme-otherside">
-    <header class="nav" id="site-nav"></header>
+    <header class="nav">
+      <a href="/"><strong>SZH</strong></a>
+      <nav class="nav-links">
+        <a href="/">Main Stream</a>
+        <a href="/skills/">Skills</a>
+        <a href="/projects/">Projects</a>
+      </nav>
+    </header>
+
     <main class="wrap">
       <section class="hero">
         <span class="eyebrow">The OtherSide</span>
@@ -16,16 +26,28 @@
         <p class="subtitle">Personal interests, tastes, and what I'm exploring on my own.</p>
         <a class="otherside-cue" href="/">← Back to main stream</a>
       </section>
+
       <section class="section">
-        <div class="grid-2" id="otherside-grid"></div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Reading &amp; Ideas</h3>
+            <p>Philosophy, market reports, and self-development books.</p>
+          </article>
+          <article class="card">
+            <h3>Media &amp; Craft</h3>
+            <p>Piano, anime character arcs and twists, and writing experiments.</p>
+          </article>
+          <article class="card">
+            <h3>Physical &amp; Play</h3>
+            <p>Workouts, martial arts, and ranked FreeFire.</p>
+          </article>
+        </div>
       </section>
     </main>
-    <footer class="footer" id="site-footer"></footer>
-    <script type="module">
-      import { renderNav, renderFooter, renderOtherSide } from "/js/render.js";
-      renderNav(document.getElementById("site-nav"));
-      renderFooter(document.getElementById("site-footer"));
-      renderOtherSide(document.getElementById("otherside-grid"));
-    </script>
+
+    <footer class="footer">
+      <span>© 2026 Syed Zulqarnain Haider</span>
+      <span>Built with Ex'orios</span>
+    </footer>
   </body>
 </html>

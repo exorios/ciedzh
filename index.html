@@ -4,36 +4,65 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Syed Zulqarnain Haider</title>
+    <link rel="preload" href="/styles/tokens.css" as="style" />
+    <link rel="preload" href="/styles/main.css" as="style" />
     <link rel="stylesheet" href="/styles/tokens.css" />
     <link rel="stylesheet" href="/styles/main.css" />
+    <script src="/js/swipe-otherside.js" defer></script>
   </head>
   <body>
-    <header class="nav" id="site-nav"></header>
+    <header class="nav">
+      <a href="/"><strong>SZH</strong></a>
+      <nav class="nav-links">
+        <a href="/skills/">Skills</a>
+        <a href="/projects/">Projects</a>
+        <a href="/research/">Research</a>
+        <a href="/work-experience/">Experience</a>
+        <a href="/education/">Education</a>
+        <a href="/certificates/">Certificates</a>
+        <a href="/otherside/">OtherSide</a>
+      </nav>
+    </header>
+
     <main class="wrap">
       <section class="hero" id="hero">
         <h1>Syed Zulqarnain Haider</h1>
         <p class="subtitle">Electrical Engineering · Systems · Product</p>
         <a class="otherside-cue" href="/otherside/">Swipe right or open OtherSide →</a>
       </section>
+
       <section class="section">
         <span class="eyebrow">Skills First</span>
-        <div class="grid-2" id="skills-grid"></div>
-        <p><a href="/skills/">Full skills taxonomy →</a></p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Research &amp; Investigation</h3>
+            <span class="chip chip--proven">EEG &amp; pilot design · proven</span>
+            <span class="chip chip--proven">Control modeling · proven</span>
+            <span class="chip chip--emerging">Cross-domain hypotheses · emerging</span>
+          </article>
+          <article class="card">
+            <h3>Systems &amp; Execution</h3>
+            <span class="chip chip--proven">Sports ops &amp; league plan · proven</span>
+            <span class="chip chip--proven">Technical writing · proven</span>
+            <span class="chip chip--emerging">Institutional redesign · emerging</span>
+          </article>
+        </div>
       </section>
-      <section class="section card" id="neurosense-card"></section>
-      <section class="section">
-        <span class="eyebrow">Selected Highlights</span>
-        <div class="grid-2" id="highlights-grid"></div>
+
+      <section class="section card">
+        <span class="eyebrow">One Case to Study</span>
+        <h2>NeuroSense</h2>
+        <p>
+          EEG-based analysis of children's cognitive and emotional responses to visual and auditory stimuli,
+          built for benchmarking and content decisions.
+        </p>
+        <a href="/projects/">Project details →</a>
       </section>
     </main>
-    <footer class="footer" id="site-footer"></footer>
-    <script type="module">
-      import { renderNav, renderFooter, renderHomeSections } from "/js/render.js";
-      import { initOtherSideSwipe } from "/js/swipe-otherside.js";
-      renderNav(document.getElementById("site-nav"));
-      renderFooter(document.getElementById("site-footer"));
-      renderHomeSections();
-      initOtherSideSwipe(document.getElementById("hero"));
-    </script>
+
+    <footer class="footer">
+      <span>© 2026 Syed Zulqarnain Haider</span>
+      <span>Built with Ex'orios</span>
+    </footer>
   </body>
 </html>

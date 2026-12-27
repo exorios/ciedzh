@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Syed Zulqarnain Haider</title>
+    <link rel="stylesheet" href="/styles/tokens.css" />
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <header class="nav" id="site-nav"></header>
+    <main class="wrap">
+      <section class="hero" id="hero">
+        <h1>Syed Zulqarnain Haider</h1>
+        <p class="subtitle">Electrical Engineering · Systems · Product</p>
+        <a class="otherside-cue" href="/otherside/">Swipe right or open OtherSide →</a>
+      </section>
+      <section class="section">
+        <span class="eyebrow">Skills First</span>
+        <div class="grid-2" id="skills-grid"></div>
+        <p><a href="/skills/">Full skills taxonomy →</a></p>
+      </section>
+      <section class="section card" id="neurosense-card"></section>
+      <section class="section">
+        <span class="eyebrow">Selected Highlights</span>
+        <div class="grid-2" id="highlights-grid"></div>
+      </section>
+    </main>
+    <footer class="footer" id="site-footer"></footer>
+    <script type="module">
+      import { renderNav, renderFooter, renderHomeSections } from "/js/render.js";
+      import { initOtherSideSwipe } from "/js/swipe-otherside.js";
+      renderNav(document.getElementById("site-nav"));
+      renderFooter(document.getElementById("site-footer"));
+      renderHomeSections();
+      initOtherSideSwipe(document.getElementById("hero"));
+    </script>
+  </body>
+</html>

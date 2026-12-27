@@ -1,23 +1,25 @@
-export function initOtherSideSwipe(heroEl, targetUrl = "/otherside/") {
-  if (!heroEl) return;
+(function () {
+  const hero = document.getElementById("hero");
+  if (!hero) return;
+
   let startX = null;
   let startY = null;
-  heroEl.style.touchAction = "pan-y";
 
-  heroEl.addEventListener("pointerdown", (e) => {
+  hero.addEventListener("pointerdown", (e) => {
     if (window.scrollY > 16) return;
     startX = e.clientX;
     startY = e.clientY;
   });
 
-  heroEl.addEventListener("pointerup", (e) => {
+  hero.addEventListener("pointerup", (e) => {
     if (startX === null || startY === null) return;
     const dx = e.clientX - startX;
     const dy = e.clientY - startY;
     startX = null;
     startY = null;
+
     if (dx > 72 && Math.abs(dx) > Math.abs(dy) * 1.5) {
-      window.location.href = targetUrl;
+      window.location.href = "/otherside/";
     }
   });
-}
+})();
